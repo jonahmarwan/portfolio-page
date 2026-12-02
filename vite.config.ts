@@ -6,7 +6,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/portfolio-page/',
+  base: 'https://jonahmarwan.github.io/portfolio-page/',
   plugins: [
     vue(),
     vueDevTools(),
