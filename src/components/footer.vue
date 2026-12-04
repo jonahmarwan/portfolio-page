@@ -27,4 +27,31 @@
         height: 15%;
         background: linear-gradient(90deg, rgba(17, 17, 17, 1) 0%, rgba(21, 21, 21, 1) 42%, rgba(34, 34, 34, 1) 100%);
     }
+
+    @media (max-width: 900px) {
+        footer {
+            z-index: 20;
+            height: 96px;
+            padding: 10px 1rem;
+            font-size: 0.75rem;
+        }
+
+        footer div {
+            height: auto !important;
+        }
+
+        footer span {
+            position: static !important;
+            display: block;
+            padding-bottom: 0 !important;
+            margin-top: 4px;
+        }
+
+        footer div[style*="position: fixed"] {
+            position: absolute !important;
+            right: 1rem !important;
+            margin-right: 0 !important;
+            text-align: right;
+        }
+    }
 </style>

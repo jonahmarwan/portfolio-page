@@ -111,8 +111,6 @@ background: linear-gradient(90deg, rgba(20, 20, 20, 1) 0%, rgba(24, 24, 24, 1) 4
 #corner-p {
   padding: 1rem;
   white-space: nowrap;
-  border: 5px solid v-bind(green_shade);
-  border-width: 5px 5px 0 0;
   text-align: center;
 }
 #nav-slider {
@@ -206,4 +204,116 @@ button:active {
                 transform: translate(100%, -100%);
             }
         }
+
+@media (max-width: 1024px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  #app {
+    min-height: auto;
+    height: auto !important;
+    margin-right: 0 !important;
+    padding: 1.5rem 1.25rem 1.25rem;
+    border-right: 0 !important;
+    border-bottom: 1px solid rgba(64, 143, 65, 0.45);
+  }
+
+  #app + div {
+    padding: 1.5rem 1.25rem 12rem;
+  }
+
+  #app + div h1,
+  #title_header {
+    line-height: 1.2;
+  }
+
+  #corner-p {
+    margin-top: 0.75rem;
+  }
+
+  #skillz_container {
+    grid-template-columns: 1fr !important;
+  }
+
+  #skillz_card {
+    justify-content: space-between;
+  }
+
+  #skillz_card span {
+    margin-left: 0 !important;
+  }
+
+  #skillz_card p {
+    white-space: normal;
+  }
+
+  #slider-button-container {
+    right: 1.25rem !important;
+    bottom: 112px !important;
+    z-index: 30;
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  #slider-button-container button {
+    min-width: 80px;
+    margin-right: 0 !important;
+    padding: 10px 18px;
+  }
+  #corner-p {
+    display: none;
+  }
+  #welcome-message {
+    display: none !important;
+  }
+  #brbr {
+    display: flex !important;
+  }
+  #sof_title {
+    z-index: -10;
+  }
+  .projects_card p {
+    white-space: nowrap !important; 
+  }
+}
+
+@media (min-width:481px) and (max-width: 1024px) {
+  #sof_title {
+    left: 0 !important;
+    width: 0;
+    white-space: nowrap; 
+  }
+  footer {
+    height: 10%;
+  }
+}
+
+@media (max-width: 480px) {
+  #app {
+    padding-inline: 1rem;
+    text-align: center;
+  }
+  #app + div {
+    padding-inline: 1rem;
+  }
+
+  #slider-button-container {
+    right: 1rem !important;
+    left: 1rem;
+    justify-content: space-between;
+  }
+
+  #slider-button-container button {
+    flex: 1;
+  }
+
+  #title_header {
+    font-size: 1.5rem !important;
+  }
+
+  footer {
+    display: none;
+  }
+}
 </style>

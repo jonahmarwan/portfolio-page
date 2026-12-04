@@ -7,10 +7,11 @@ import green_shade from '../App.vue'
 
 </script>
 <template>
-    <p style="display: grid; place-items: center;">{{ message }}</p>
-    <a href="https://www.buymeacoffee.com/jonahmarw" target="_blank">
-        <button>Support my work or place a gig 👈</button>
+    <p id="sof_title" style="display: grid; place-items: center;">Software & Hardware Developer 💻</p>
+    <br id="brbr" style="display: none;">
+    <p id="welcome-message" style="display: grid; place-items: center;">{{ message }}</p>
+    <a id="support-button" href="https://www.buymeacoffee.com/jonahmarw" target="_blank">
+        <button>Support my work or place a gig </button>
     </a>
     <p id="corner-p">{{ viewers }} are currently watching.. 👀</p>
-    <p style="display: grid; place-items: center;">Software Developer 💻</p>
 </template>

@@ -28,10 +28,12 @@
 
 <script setup>
 import { ref } from 'vue'
+const isOpen = ref(false)
 const counterEmit = defineEmits(['changeCounter'])
 
 function handleClick(value) {
 	counterEmit('changeCounter', value)
+	isOpen.value = false
 }
 const links = [
 	{ label: 'About Me', to: 0 },
@@ -119,8 +121,9 @@ const links = [
 		align-items: stretch;
 		gap: 0;
 		padding: 12px 24px 24px;
-		background: #fff;
-		border-bottom: 1px solid #e8e6e1;
+		background: #1b1b1b;
+		border-bottom: 1px solid #408f41;
+		box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
 	}
 	.navbar__menu--open { display: flex; }
 	.navbar__link, .navbar__action { padding: 14px 0; }
